@@ -59,7 +59,7 @@
 
     <properties>
         <!-- The mailroom repo's modules: core, http, test and tck, in both sets. -->
-        <mailroom.version>0.1.0-SNAPSHOT</mailroom.version>
+        <mailroom.version>0.1.0</mailroom.version>
         <build-helper.version>3.8.0</build-helper.version>
     </properties>
 

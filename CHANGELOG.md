@@ -5,6 +5,8 @@ All notable changes to mailroom-smtp2go are listed here. The format follows
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-11-29
+
 ### Added
 
 - A README quick start for either set: the dependency, what to set up at SMTP2GO, the plain Java builder, and
@@ -35,4 +37,5 @@ All notable changes to mailroom-smtp2go are listed here. The format follows
 - A sanitized SMTP2GO send response as a test fixture.
 - CI and release workflows from mailroom-parent 0.3.0's templates; snapshots deploy from `main`.
 
-[Unreleased]: https://github.com/primelogiclabio/mailroom-smtp2go/commits/main
+[Unreleased]: https://github.com/primelogiclabio/mailroom-smtp2go/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/primelogiclabio/mailroom-smtp2go/tree/v0.1.0
