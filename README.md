@@ -6,8 +6,8 @@ Unofficial SMTP2GO API transport for [mailroom](https://github.com/primelogiclab
 > **Unofficial.** This project is not affiliated with, endorsed by or supported by SMTP2GO. "SMTP2GO" is a trademark
 > of its owner and is used here only to say which service the library works with.
 
-> **Status:** complete for mailroom's first phase (sending, SMTP2GO templates, SMTP2GO's errors and limits, and a
-> live smoke test), but not released yet. Snapshots are published from `main`.
+> **Status:** 0.1.0 is released, complete for mailroom's first phase: sending, SMTP2GO templates, SMTP2GO's errors
+> and limits, and a live smoke test. Snapshots of the next version are published from `main`.
 
 ## Quick start
 
@@ -15,13 +15,13 @@ Unofficial SMTP2GO API transport for [mailroom](https://github.com/primelogiclab
 
 Pick the set by the Java your app runs on: `mailroom-smtp2go` on Java 21 or newer, `mailroom-smtp2go-java8` on Java 8
 to 20. It brings `mailroom-core` and `mailroom-http` of the same set with it. The artifacts come from
-`repo.primelogiclab.io`; add its repositories as shown in [Getting the snapshots](#getting-the-snapshots).
+`repo.primelogiclab.io`; add its repositories as shown in [Getting the artifacts](#getting-the-artifacts).
 
 ```xml
 <dependency>
     <groupId>io.primelogiclab.mailroom</groupId>
     <artifactId>mailroom-smtp2go</artifactId>   <!-- or mailroom-smtp2go-java8 -->
-    <version>0.1.0-SNAPSHOT</version>
+    <version>0.1.0</version>
 </dependency>
 ```
 
@@ -197,9 +197,10 @@ artifacts.
 | `mailroom-smtp2go` | Java 21 | `mailroom-core`, `mailroom-http` |
 | `mailroom-smtp2go-java8` | Java 8 | `mailroom-core-java8`, `mailroom-http-java8` |
 
-## Getting the snapshots
+## Getting the artifacts
 
-Artifacts are published to `https://repo.primelogiclab.io`, which can be read without signing in. Add:
+Artifacts are published to `https://repo.primelogiclab.io`, which can be read without signing in: releases to
+`releases`, and snapshots of `main` to `snapshots`. Add:
 
 ```xml
 <repositories>
@@ -217,7 +218,8 @@ Artifacts are published to `https://repo.primelogiclab.io`, which can be read wi
 </repositories>
 ```
 
-Coordinates: groupId `io.primelogiclab.mailroom`, artifactIds as above, version `0.1.0-SNAPSHOT`.
+Coordinates: groupId `io.primelogiclab.mailroom`, artifactIds as above, version `0.1.0`. Only the `releases`
+repository is needed for a release.
 
 ## Building
 
